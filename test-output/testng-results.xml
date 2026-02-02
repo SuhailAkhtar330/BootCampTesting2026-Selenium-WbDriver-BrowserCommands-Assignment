@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-02T12:45:55 IST" name="Default suite" finished-at="2026-02-02T12:47:04 IST" duration-ms="69352">
+    <groups>
+    </groups>
+    <test started-at="2026-02-02T12:45:55 IST" name="Default test" finished-at="2026-02-02T12:47:04 IST" duration-ms="69352">
+      <class name="com.BrowserCommandsAssignment.BrowserCommands_Assignment01">
+        <test-method signature="ChromeBrowserTest()[pri:0, instance:com.BrowserCommandsAssignment.BrowserCommands_Assignment01@411f53a0]" started-at="2026-02-02T12:45:55 IST" name="ChromeBrowserTest" finished-at="2026-02-02T12:46:16 IST" duration-ms="21328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ChromeBrowserTest -->
+        <test-method signature="EdgeBrowserTest()[pri:0, instance:com.BrowserCommandsAssignment.BrowserCommands_Assignment01@411f53a0]" started-at="2026-02-02T12:46:16 IST" name="EdgeBrowserTest" finished-at="2026-02-02T12:46:37 IST" duration-ms="21196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EdgeBrowserTest -->
+        <test-method signature="FirefoxBrowserTest()[pri:0, instance:com.BrowserCommandsAssignment.BrowserCommands_Assignment01@411f53a0]" started-at="2026-02-02T12:46:37 IST" name="FirefoxBrowserTest" finished-at="2026-02-02T12:47:04 IST" duration-ms="26746" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FirefoxBrowserTest -->
+      </class> <!-- com.BrowserCommandsAssignment.BrowserCommands_Assignment01 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
